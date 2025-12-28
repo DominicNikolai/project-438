@@ -1,18 +1,18 @@
 body {
-    background: black;
-    color: #ccee99;
-    text-align: center;
-    overflow: hidden;
+  background: black;
+  color: #ccee99;
+  text-align: center;
+  overflow: hidden;
 }
 
 #wrap {
-    border: 0px solid #333;  
-    width:1920px;
-    height:1080px;
+  border: 0px solid #333;
+  width: 1920px;
+  height: 1080px;
   margin: 0 auto;
 }
 
 #images img {
-    width: 100px;
-    height: auto;
+  width: 100px;
+  height: auto;
 }

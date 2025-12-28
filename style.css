@@ -1,6 +1,7 @@
 body {
   background: black;
   color: #ccee99;
+  margin: 0;
   text-align: center;
   overflow: hidden;
 }
